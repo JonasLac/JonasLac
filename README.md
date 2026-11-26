@@ -27,11 +27,12 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [BibliotecaSpringBoot](https://github.com/JonasLac/BibliotecaSpringBoot) | API de gerenciamento de acervo com front-end em React | Java · Spring Boot · React · Tailwind |
-| [ListaDeTarefasSpringBoot](https://github.com/JonasLac/ListaDeTarefasSpringBoot) | API REST de tarefas com CRUD completo | Java · Spring Boot |
-| [SistemaCadastroAluno](https://github.com/JonasLac/SistemaCadastroAluno) | Sistema de cadastro escolar | Java |
-| [Concessionaria](https://github.com/JonasLac/Concessionaria) | Sistema de gestão de veículos | Java |
-| [pix-facil-go](https://github.com/JonasLac/pix-facil-go) | Gerador de cobranças Pix | TypeScript |
+| [BibliotecaSpringBoot](https://github.com/JonasLac/BibliotecaSpringBoot) | Gerenciamento de biblioteca: API REST + front-end | Java · Spring Boot · React · Vite |
+| [ListaDeTarefasSpringBoot](https://github.com/JonasLac/ListaDeTarefasSpringBoot) | API REST de gerenciamento de tarefas | Java 17 · Spring Boot · JPA · MapStruct · H2 |
+| [Concessionaria](https://github.com/JonasLac/Concessionaria) | API REST para concessionária | Java 17 · Spring Boot · JPA · PostgreSQL |
+| [SistemaCadastroAluno](https://github.com/JonasLac/SistemaCadastroAluno) | Cadastro de alunos com orientação a objetos | Java |
+| [pix-facil-go](https://github.com/JonasLac/pix-facil-go) | Cadastro de chaves Pix e geração de QR Codes | React · TypeScript · Capacitor |
+| [Fokko2.0](https://github.com/JonasLac/Fokko2.0) | App de produtividade com tarefas e Pomodoro | React · TypeScript · Capacitor |
 
 ### 📈 Agora
 
