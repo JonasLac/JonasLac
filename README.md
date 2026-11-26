@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jonas-lacerda-6a4433266"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jonaslacerdasa@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Portfólio-em%20breve-555555?style=for-the-badge" alt="Portfólio em breve">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-em%20breve-555555?style=for-the-badge" alt="Portfólio em breve">
 </p>
 
 ---
